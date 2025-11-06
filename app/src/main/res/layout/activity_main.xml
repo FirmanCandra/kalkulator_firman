@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:padding="16dp">
+
+    <!-- Display -->
+    <LinearLayout
+        android:id="@+id/displayBox"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/tvExpr"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_dim"
+            android:textSize="18sp"
+            android:gravity="end"
+            android:ellipsize="start"
+            android:maxLines="1"
+            android:text="" />
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_white"
+            android:textStyle="bold"
+            android:textSize="40sp"
+            android:gravity="end"
+            android:minHeight="72dp"
+            android:text="0" />
+    </LinearLayout>
+
+    <!-- Grid 4 kolom -->
+    <GridLayout
+        android:id="@+id/grid"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:useDefaultMargins="true"
+        android:alignmentMode="alignMargins"
+        app:layout_constraintTop_toBottomOf="@id/displayBox"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <!-- Baris 1:  AC  ±  %  ÷ -->
+        <com.google.android.material.button.MaterialButton
+            style="@style/Calc.Function"
+            android:id="@+id/btnAC" android:text="AC"/>
+        <com.google.android.material.button.MaterialButton
+            style="@style/Calc.Function"
+            android:id="@+id/btnPlusMinus" android:text="±"/>
+        <com.google.android.material.button.MaterialButton
+            style="@style/Calc.Function"
+            android:id="@+id/btnPercent" android:text="%"/>
+        <com.google.android.material.button.MaterialButton
+            style="@style/Calc.Operator"
+            android:id="@+id/btnDiv" android:text="÷"/>
+
+        <!-- Baris 2: 7 8 9 × -->
+        <com.google.android.material.button.MaterialButton style="@style/Calc.Digit" android:id="@+id/btn7" android:text="7"/>
+        <com.google.android.material.button.MaterialButton style="@style/Calc.Digit" android:id="@+id/btn8" android:text="8"/>
+        <com.google.android.material.button.MaterialButton style="@style/Calc.Digit" android:id="@+id/btn9" android:text="9"/>
+        <com.google.android.material.button.MaterialButton style="@style/Calc.Operator" android:id="@+id/btnMul" android:text="×"/>
+
+        <!-- Baris 3: 4 5 6 − -->
+        <com.google.android.material.button.MaterialButton style="@style/Calc.Digit" android:id="@+id/btn4" android:text="4"/>
+        <com.google.android.material.button.MaterialButton style="@style/Calc.Digit" android:id="@+id/btn5" android:text="5"/>
+        <com.google.android.material.button.MaterialButton style="@style/Calc.Digit" android:id="@+id/btn6" android:text="6"/>
+        <com.google.android.material.button.MaterialButton style="@style/Calc.Operator" android:id="@+id/btnMinus" android:text="−"/>
+
+        <!-- Baris 4: 1 2 3 + -->
+        <com.google.android.material.button.MaterialButton style="@style/Calc.Digit" android:id="@+id/btn1" android:text="1"/>
+        <com.google.android.material.button.MaterialButton style="@style/Calc.Digit" android:id="@+id/btn2" android:text="2"/>
+        <com.google.android.material.button.MaterialButton style="@style/Calc.Digit" android:id="@+id/btn3" android:text="3"/>
+        <com.google.android.material.button.MaterialButton style="@style/Calc.Operator" android:id="@+id/btnPlus" android:text="+"/>
+
+        <!-- Baris 5: 0(2 kolom)  .  =   + tombol DEL opsional -->
+        <com.google.android.material.button.MaterialButton
+            style="@style/Calc.Digit"
+            android:id="@+id/btn0" android:text="0"
+            android:layout_columnSpan="2"/>
+        <com.google.android.material.button.MaterialButton style="@style/Calc.Digit" android:id="@+id/btnDot" android:text="."/>
+        <com.google.android.material.button.MaterialButton style="@style/Calc.Equal" android:id="@+id/btnEq" android:text="="/>
+
+        <!-- Del opsional (letakkan di baris 1, kolom 1, ganti AC jika mau) -->
+    </GridLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,22 @@
+<resources>
+    <!-- WARNA DEFAULT (biar themes.xml lama tidak error) -->
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="purple_200">#BB86FC</color>
+
+
+    <!-- WARNA KALKULATOR DARK -->
+    <color name="bg_dark">#000000</color>
+    <color name="btn_digit">#3A3A3C</color>
+    <color name="btn_function">#A1A1A1</color>
+    <color name="btn_operator">#FF9500</color>
+    <color name="btn_equal">#FF9500</color>
+    <color name="text_white">#FFFFFFFF</color>
+    <color name="text_black">#FF000000</color>
+    <color name="text_dim">#99FFFFFF</color>
+    <color name="ripple_white_20">#33FFFFFF</color>
+</resources>

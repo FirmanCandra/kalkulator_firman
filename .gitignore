@@ -1,0 +1,64 @@
+# ======================
+# Android / Gradle files
+# ======================
+*.iml
+.gradle/
+build/
+captures/
+local.properties
+.idea/
+.DS_Store
+.externalNativeBuild/
+.cxx/
+
+# ======================
+# Generated files
+# ======================
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.jar
+*.war
+*.ear
+
+# ======================
+# Log & temp files
+# ======================
+*.log
+*.tmp
+*.temp
+
+# ======================
+# Keystore & signing
+# ======================
+*.jks
+*.keystore
+*.pem
+*.key
+*.p12
+
+# ======================
+# Android Studio specific
+# ======================
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# ======================
+# OS-specific files
+# ======================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.swp
+
+# ======================
+# Gradle Wrapper (keep binaries)
+# ======================
+!gradle/wrapper/gradle-wrapper.jar
